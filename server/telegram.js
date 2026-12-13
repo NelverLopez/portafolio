@@ -9,14 +9,7 @@ import { CORREO_NELVER, enviarCorreo, env, rutaPdf, rutaPdfSubido, sitio, urlPdf
 //    en Telegram y la respuesta aparece en la página.
 //  - El bot es privado: solo atiende a Nelver (a cualquier otra persona no le responde).
 //
-// Variables de entorno (en Dokploy, no en el repo):
-//   TELEGRAM_BOT_TOKEN   token que da @BotFather
-//   TELEGRAM_CHAT_ID     chat de Nelver donde llegan los avisos (o TELEGRAM_ADMIN_ID; el bot lo dice con /miid)
-//
-// Para cambiar el CV, Nelver le manda el PDF al bot: queda fijado en su chat y el servidor lo vuelve a
-// descargar de ahí al arrancar, así sobrevive a los despliegues sin guardar nada en el servidor.
-//
-// Todo se guarda en memoria: un reinicio cierra los chats abiertos, lo que es aceptable para un portafolio.
+// La configuración (claves y servicios) vive solo en las variables de entorno del servidor.
 
 const token = () => env('TELEGRAM_BOT_TOKEN');
 // Chat donde Nelver recibe los avisos. Acepta TELEGRAM_CHAT_ID, el nombre que ya usa en otros proyectos.

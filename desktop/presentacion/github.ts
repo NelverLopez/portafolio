@@ -7,7 +7,7 @@ import { PRESENTACIONES, type Diapo, type Presentacion } from './diapos';
 import { registrarApps } from '../apps';
 
 // Proyectos que llegan solos desde GitHub (repos de NelverLopez con portafolio.json).
-// Si el id coincide con un proyecto fijo (por ejemplo «autotest»), solo le pone su enlace a GitHub;
+// Si el id coincide con un proyecto fijo (por ejemplo «diagnostico»), solo le pone su enlace a GitHub;
 // si es nuevo, se arma su ficha y su presentación con lo que dice el portafolio.json.
 
 export interface ProyectoGitHub {

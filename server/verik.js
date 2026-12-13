@@ -6,15 +6,7 @@ import { resumenProyectos } from './proyectos.js';
 // llegue al navegador. Puede preparar el envío del CV por correo o WhatsApp, pero el envío solo ocurre
 // cuando el visitante lo confirma en pantalla.
 //
-// Variables de entorno (en Dokploy, no en el repo):
-//   ANTHROPIC_API_KEY         clave de la Claude Console
-//   VERIK_MODEL               opcional, por defecto claude-haiku-5-5
-//   GMAIL_USER                correo que envía (nelverlopez.e.e@gmail.com)
-//   GMAIL_APP_PASSWORD        contraseña de aplicación de Google
-//   WA_API_URL                URL de Whats-up-api, por ejemplo https://wa.midominio.com
-//   WA_API_KEY                x-api-key de Whats-up-api
-//   WA_SESSION_ID             sesión de WhatsApp conectada
-//   SITIO_URL                 https://nelverlopez.com
+// La configuración (claves y servicios) vive solo en las variables de entorno del servidor.
 
 import { CORREO_NELVER, NOMBRE, enviarCorreo, env, sitio, urlPdf } from './correo.js';
 import { avisar, esc, pedirEnvioPersonal, telegramActivo } from './telegram.js';

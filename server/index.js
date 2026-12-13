@@ -14,7 +14,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 const app = express();
-// Detrás de Traefik (Dokploy): la IP real del visitante viene en X-Forwarded-For.
+// Detrás del proxy: la IP real del visitante viene en X-Forwarded-For.
 app.set('trust proxy', 1);
 app.use(cors());
 

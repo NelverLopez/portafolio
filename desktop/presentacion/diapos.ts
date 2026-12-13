@@ -53,8 +53,8 @@ export const NOTA_MUESTRA =
   'Es un proyecto cerrado: el código original es privado. Su versión de muestra, con datos ficticios, se publica en GitHub y da una idea base de cómo se desarrolló.';
 export const NOTA_PROPIO = 'Es un proyecto propio. Su repositorio de muestra se publicará en GitHub.';
 
-export const AUTOTEST: Presentacion = {
-  id: 'autotest',
+export const DIAGNOSTICO: Presentacion = {
+  id: 'diagnostico',
   nombre: 'Diagnóstico PC',
   icon: Laptop,
   color: '#c2334f',
@@ -294,7 +294,7 @@ export const PORTAFOLIO: Presentacion = {
       puntos: [
         { icon: Package, t: 'Carga por partes', d: 'Cada ventana se descarga solo cuando se abre.' },
         { icon: Database, t: 'Un servidor pequeño', d: 'Node.js sirve el sitio y la API de Verik.' },
-        { icon: Layers, t: 'Despliegue automático', d: 'Docker y Dokploy publican cada cambio.' },
+        { icon: Layers, t: 'Despliegue automático', d: 'Docker publica cada cambio.' },
       ],
       narracion: 'Para que cargue rápido, cada ventana se descarga solo cuando se abre. Un servidor pequeño en Node atiende el sitio y a mí, y cada cambio se publica solo con Docker.',
     },
@@ -377,4 +377,4 @@ export const INVENTARIO: Presentacion = {
   ],
 };
 
-export const PRESENTACIONES: Presentacion[] = [AUTOTEST, VERIK, PORTAFOLIO, INVENTARIO];
+export const PRESENTACIONES: Presentacion[] = [DIAGNOSTICO, VERIK, PORTAFOLIO, INVENTARIO];

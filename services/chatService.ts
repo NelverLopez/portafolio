@@ -15,7 +15,7 @@ export interface RespuestaVerik {
   accion: AccionEnvio | null;
 }
 
-// Verik corre en el servidor del sitio (/api/verik), que llama a Claude con la clave guardada en Dokploy.
+// Verik corre en el servidor del sitio (/api/verik), que llama a Claude con la clave guardada en el servidor.
 export async function hablarConVerik(historial: ChatMessage[]): Promise<RespuestaVerik> {
   try {
     const r = await fetch('/api/verik', {

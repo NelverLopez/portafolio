@@ -21,7 +21,7 @@ Para quitarlo del sitio, borra `portafolio.json`, archiva el repositorio o hazlo
 | `icono` | `web`, `ia`, `escritorio`, `movil`, `datos`, `servidor`, `inventario`, `tienda`, `reportes`, `documentos`, `herramienta`, `automatizacion`, `sistema`, `codigo` | No |
 | `color` | Color del proyecto, en formato `#RRGGBB` | No |
 | `orden` | Número para ordenar (menor sale primero) | No |
-| `id` | Para enlazar el repo con un proyecto que ya está en el sitio: `autotest`, `verik`, `portafolio` o `inventario` | No |
+| `id` | Para enlazar el repo con un proyecto que ya está en el sitio: `diagnostico`, `verik`, `portafolio` o `inventario` | No |
 | `diapositivas` | Diapositivas extra (hasta 10): `etiqueta`, `titulo`, `texto` y/o `puntos` (`titulo` y `texto`), y `narracion` opcional | No |
 
 Si no pones diapositivas, la presentación se arma sola con el problema, la solución, el resultado y las tecnologías.
@@ -31,4 +31,4 @@ Si no pones diapositivas, la presentación se arma sola con el problema, la solu
 Nunca subas el código original ni datos reales. Haz una **versión de muestra**: quita nombres de la empresa,
 contraseñas, cadenas de conexión y datos de clientes; usa datos ficticios. Pon `"cerrado": true`.
 Para que el repo de muestra quede como el botón de GitHub de Diagnóstico PC o del inventario que ya están en el sitio,
-pon `"id": "autotest"` o `"id": "inventario"`.
+pon `"id": "diagnostico"` o `"id": "inventario"`.

@@ -1,5 +1,5 @@
 # Multi-stage Dockerfile for building the Vite React app with Node 20
-# Optimizado para despliegue en Dockploy
+# Optimizado para despliegue en el panel de despliegue
 # Stage 1: builder
 FROM node:20-alpine AS builder
 WORKDIR /app
@@ -14,7 +14,7 @@ RUN npm install
 COPY . .
 
 # Build arguments for environment variables needed at build time
-# Dockploy will inject these automatically
+# el panel de despliegue will inject these automatically
 ARG VITE_N8N_WEBHOOK_URL
 ENV VITE_N8N_WEBHOOK_URL=$VITE_N8N_WEBHOOK_URL
 
@@ -34,11 +34,11 @@ RUN npm install --omit=dev
 COPY --from=builder /app/dist ./dist
 COPY server ./server
 
-# Listen on the platform-assigned port (Dockploy provides PORT env variable)
+# Listen on the platform-assigned port (el panel de despliegue provides PORT env variable)
 # Default to 3000 if PORT is not set (for local testing)
 ENV PORT=3000
 EXPOSE 3000
 
 # Start the Node/Express server which reads process.env.PORT
-# Dockploy will automatically set PORT to the correct value
+# el panel de despliegue will automatically set PORT to the correct value
 CMD ["node", "server/index.js"]

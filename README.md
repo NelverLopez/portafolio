@@ -4,8 +4,7 @@ El código de [nelverlopez.com](https://nelverlopez.com): un portafolio que se v
 **Verik**, un asistente que presenta mi experiencia y mis proyectos, habla en voz alta si la persona quiere y envía
 mi CV por correo o WhatsApp.
 
-> Copia pública del sitio, sin secretos: las claves viven solo en las variables del servidor
-> (ver [`env.ejemplo`](env.ejemplo)).
+> Copia pública del sitio, sin secretos: las claves viven solo en el servidor.
 
 ## Qué hace
 
@@ -28,8 +27,7 @@ mi CV por correo o WhatsApp.
 | Interfaz | React, TypeScript, Vite |
 | Servidor | Node.js con Express (`server/`) |
 | Asistente | API de Claude con herramientas para preparar envíos y conectar en vivo |
-| Envíos | Gmail (contraseña de aplicación) y una API de WhatsApp propia |
-| Despliegue | Docker y Dokploy, con despliegue automático en cada push |
+| Despliegue | Docker, con despliegue automático en cada push |
 
 ```
 server/
@@ -41,13 +39,3 @@ server/
   clima.js       clima de Costa Rica para el fondo
 desktop/         el escritorio: ventanas, apps, presentación de proyectos, voz
 ```
-
-## Correrlo
-
-```sh
-npm install
-npm run build
-npm start          # http://localhost:3000
-```
-
-Sin `ANTHROPIC_API_KEY`, el sitio funciona y Verik avisa que no está disponible.

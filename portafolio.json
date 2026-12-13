@@ -1,0 +1,8 @@
+{
+  "id": "portafolio",
+  "nombre": "Portafolio con Verik",
+  "tipo": "Desarrollo web e IA",
+  "cerrado": true,
+  "icono": "web",
+  "orden": 3
+}

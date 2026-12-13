@@ -1,0 +1,22 @@
+{
+  "nombre": "Nombre del proyecto",
+  "tipo": "Desarrollo web",
+  "cerrado": false,
+  "icono": "web",
+  "color": "#2563eb",
+  "problema": "Qué se hacía mal o a mano antes, en una o dos oraciones.",
+  "solucion": "Qué se construyó para resolverlo, en una oración.",
+  "resultado": "Qué cambió gracias al proyecto. Si hay un número real, ponlo.",
+  "tecnologias": ["Python", "Django", "PostgreSQL"],
+  "diapositivas": [
+    {
+      "etiqueta": "Cómo funciona",
+      "titulo": "Del usuario al resultado",
+      "puntos": [
+        { "titulo": "Paso 1", "texto": "Qué pasa primero." },
+        { "titulo": "Paso 2", "texto": "Qué pasa después." },
+        { "titulo": "Paso 3", "texto": "Qué se obtiene al final." }
+      ]
+    }
+  ]
+}
